@@ -1,6 +1,6 @@
-﻿# MOE-Laravel-Core
+# MOE-Laravel-Core
 
-Core package for MOE ecosystem â€” Base contracts, traits, and classes for Laravel.
+Core package for MOE ecosystem — Base contracts, traits, and classes for Laravel.
 
 ## Installation
 
