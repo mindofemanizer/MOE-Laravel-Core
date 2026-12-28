@@ -5,7 +5,7 @@ Core package for MOE ecosystem — Base contracts, traits, and classes for Larav
 ## Installation
 
 ```bash
-composer require moe/laravel-core:dev-main
+composer require moe/laravel-core:^1.0
 php artisan vendor:publish --provider="Moe\Core\CoreServiceProvider" --tag="core-config"
 ```
 
@@ -92,7 +92,7 @@ return [
 
 ## Requirements
 
-- PHP ^8.2
+- PHP ^8.3
 - Laravel ^13.0
 
 ## License
